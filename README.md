@@ -157,4 +157,4 @@ theta = 45.00 graus
 
 ## 🎓 Contexto acadêmico
 
-Projeto feito como **Trabalho de Extensão** da disciplina de Álgebra Linear e Geometria Analítica do curso de **Bacharelado em Sistemas de Informação** da **Universidade do Estado de Santa Catarina (UDESC), Centro de Educação Superior do Alto Vale do Itajaí (CEPLAN)**, no semestre 2026/2.
+Projeto feito como **Trabalho de Extensão** da disciplina de Álgebra Linear e Geometria Analítica do curso de **Bacharelado em Sistemas de Informação** da **Universidade do Estado de Santa Catarina (UDESC), Centro de Educação Superior do Planalto Norte (CEPLAN)**, no semestre 2026/2.
